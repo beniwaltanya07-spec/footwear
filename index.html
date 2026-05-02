@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="StepGreen – Premium footwear collection featuring flats, heels, sneakers, boots, and more." />
+    <title>StepGreen | Premium Footwear Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-icon">👟</span>
+            <span class="logo-text">Step<span class="accent">Green</span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#deals">Deals</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="icon-btn" id="searchBtn" title="Search">🔍</button>
+            <button class="icon-btn cart-btn" id="cartBtn" title="Cart">
+                🛒 <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+        <button class="hamburger" id="hamburger">☰</button>
+    </nav>
+
+    <!-- SEARCH BAR -->
+    <div class="search-overlay" id="searchOverlay">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search footwear..." />
+            <button id="closeSearch">✕</button>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="hero-subtitle">New Collection 2025</p>
+            <h1>Walk in <span class="gradient-text">Style</span> &amp; Comfort</h1>
+            <p class="hero-desc">Explore our premium collection of footwear — from elegant heels to casual flats, sporty
+                sneakers to timeless boots.</p>
+            <div class="hero-btns">
+                <a href="#collection" class="btn-primary">Shop Now</a>
+                <a href="#categories" class="btn-outline">Browse Categories</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-circle"></div>
+            <div class="floating-shoe shoe1">👠</div>
+            <div class="floating-shoe shoe2">👟</div>
+            <div class="floating-shoe shoe3">🥾</div>
+            <div class="floating-shoe shoe4">🩴</div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat"><span class="stat-num">500+</span><span>Styles</span></div>
+            <div class="stat"><span class="stat-num">50+</span><span>Brands</span></div>
+            <div class="stat"><span class="stat-num">10K+</span><span>Customers</span></div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories" id="categories">
+        <div class="section-header">
+            <p class="section-tag">Browse by Type</p>
+            <h2>Our <span class="accent">Categories</span></h2>
+        </div>
+        <div class="category-grid">
+            <div class="cat-card active" data-filter="all">
+                <div class="cat-icon">👟</div>
+                <span>All</span>
+            </div>
+            <div class="cat-card" data-filter="heels">
+                <div class="cat-icon">👠</div>
+                <span>Heels</span>
+            </div>
+            <div class="cat-card" data-filter="flats">
+                <div class="cat-icon">🥿</div>
+                <span>Flats</span>
+            </div>
+            <div class="cat-card" data-filter="sneakers">
+                <div class="cat-icon">👟</div>
+                <span>Sneakers</span>
+            </div>
+            <div class="cat-card" data-filter="boots">
+                <div class="cat-icon">🥾</div>
+                <span>Boots</span>
+            </div>
+            <div class="cat-card" data-filter="sandals">
+                <div class="cat-icon">🩴</div>
+                <span>Sandals</span>
+            </div>
+            <div class="cat-card" data-filter="loafers">
+                <div class="cat-icon">👞</div>
+                <span>Loafers</span>
+            </div>
+            <div class="cat-card" data-filter="wedges">
+                <div class="cat-icon">👡</div>
+                <span>Wedges</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT COLLECTION -->
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <p class="section-tag">Our Products</p>
+            <h2>Latest <span class="accent">Collection</span></h2>
+        </div>
+        <div class="products-grid" id="productsGrid">
+
+            <!-- Heels -->
+            <div class="product-card" data-category="heels">
+                <div class="product-badge">New</div>
+                <div class="product-emoji">👠</div>
+                <div class="product-info">
+                    <p class="product-cat">Heels</p>
+                    <h3>Classic Stiletto</h3>
+                    <p class="product-desc">Elegant 4-inch stiletto perfect for formal occasions.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#2d2d2d"></span>
+                        <span class="color-dot" style="background:#8B0000"></span>
+                        <span class="color-dot" style="background:#f5c518"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹2,499</span>
+                        <button class="add-cart" data-name="Classic Stiletto" data-price="2499">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="heels">
+                <div class="product-badge sale">Sale</div>
+                <div class="product-emoji">👠</div>
+                <div class="product-info">
+                    <p class="product-cat">Heels</p>
+                    <h3>Block Heel Pumps</h3>
+                    <p class="product-desc">Comfortable chunky block heels for all-day wear.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#fff"></span>
+                        <span class="color-dot" style="background:#3a5a40"></span>
+                        <span class="color-dot" style="background:#c9b99a"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹1,899 <s class="old-price">₹2,499</s></span>
+                        <button class="add-cart" data-name="Block Heel Pumps" data-price="1899">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="heels">
+                <div class="product-emoji">👡</div>
+                <div class="product-info">
+                    <p class="product-cat">Heels</p>
+                    <h3>Kitten Heel Mules</h3>
+                    <p class="product-desc">Sophisticated kitten heels with open-toe design.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#d4a1c0"></span>
+                        <span class="color-dot" style="background:#f5e6d3"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹2,199</span>
+                        <button class="add-cart" data-name="Kitten Heel Mules" data-price="2199">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Flats -->
+            <div class="product-card" data-category="flats">
+                <div class="product-badge">Bestseller</div>
+                <div class="product-emoji">🥿</div>
+                <div class="product-info">
+                    <p class="product-cat">Flats</p>
+                    <h3>Ballet Flats</h3>
+                    <p class="product-desc">Classic ballet flats with cushioned insole for comfort.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#2d2d2d"></span>
+                        <span class="color-dot" style="background:#f5c518"></span>
+                        <span class="color-dot" style="background:#d4a1c0"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹999</span>
+                        <button class="add-cart" data-name="Ballet Flats" data-price="999">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="flats">
+                <div class="product-emoji">🥿</div>
+                <div class="product-info">
+                    <p class="product-cat">Flats</p>
+                    <h3>Pointed Toe Flats</h3>
+                    <p class="product-desc">Sleek pointed-toe design for a smart-casual look.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#3a5a40"></span>
+                        <span class="color-dot" style="background:#fff"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹1,299</span>
+                        <button class="add-cart" data-name="Pointed Toe Flats" data-price="1299">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sneakers -->
+            <div class="product-card" data-category="sneakers">
+                <div class="product-badge">New</div>
+                <div class="product-emoji">👟</div>
+                <div class="product-info">
+                    <p class="product-cat">Sneakers</p>
+                    <h3>Air Comfort Runner</h3>
+                    <p class="product-desc">Lightweight mesh sneakers with air-cushion sole.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#3a5a40"></span>
+                        <span class="color-dot" style="background:#fff"></span>
+                        <span class="color-dot" style="background:#2d2d2d"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹3,499</span>
+                        <button class="add-cart" data-name="Air Comfort Runner" data-price="3499">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="sneakers">
+                <div class="product-badge sale">Sale</div>
+                <div class="product-emoji">👟</div>
+                <div class="product-info">
+                    <p class="product-cat">Sneakers</p>
+                    <h3>Canvas Low-Top</h3>
+                    <p class="product-desc">Casual canvas sneakers in vibrant colorways.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#4caf50"></span>
+                        <span class="color-dot" style="background:#f5c518"></span>
+                        <span class="color-dot" style="background:#e74c3c"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹1,699 <s class="old-price">₹2,199</s></span>
+                        <button class="add-cart" data-name="Canvas Low-Top" data-price="1699">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="sneakers">
+                <div class="product-emoji">👟</div>
+                <div class="product-info">
+                    <p class="product-cat">Sneakers</p>
+                    <h3>Platform Sneakers</h3>
+                    <p class="product-desc">Chunky platform sole sneakers for a bold statement.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#fff"></span>
+                        <span class="color-dot" style="background:#2d2d2d"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹2,999</span>
+                        <button class="add-cart" data-name="Platform Sneakers" data-price="2999">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Boots -->
+            <div class="product-card" data-category="boots">
+                <div class="product-badge">Trending</div>
+                <div class="product-emoji">🥾</div>
+                <div class="product-info">
+                    <p class="product-cat">Boots</p>
+                    <h3>Ankle Chelsea Boot</h3>
+                    <p class="product-desc">Sleek Chelsea boots with elastic side panels.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#2d2d2d"></span>
+                        <span class="color-dot" style="background:#6b4226"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹4,299</span>
+                        <button class="add-cart" data-name="Ankle Chelsea Boot" data-price="4299">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="boots">
+                <div class="product-emoji">🥾</div>
+                <div class="product-info">
+                    <p class="product-cat">Boots</p>
+                    <h3>Knee-High Heeled Boot</h3>
+                    <p class="product-desc">Dramatic knee-high boots with a subtle heel.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#2d2d2d"></span>
+                        <span class="color-dot" style="background:#c9b99a"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹5,999</span>
+                        <button class="add-cart" data-name="Knee-High Heeled Boot" data-price="5999">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sandals -->
+            <div class="product-card" data-category="sandals">
+                <div class="product-badge">New</div>
+                <div class="product-emoji">🩴</div>
+                <div class="product-info">
+                    <p class="product-cat">Sandals</p>
+                    <h3>Strappy Gladiator</h3>
+                    <p class="product-desc">Boho-chic gladiator sandals with multi-strap design.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#c9b99a"></span>
+                        <span class="color-dot" style="background:#2d2d2d"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹1,499</span>
+                        <button class="add-cart" data-name="Strappy Gladiator" data-price="1499">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="sandals">
+                <div class="product-emoji">🩴</div>
+                <div class="product-info">
+                    <p class="product-cat">Sandals</p>
+                    <h3>Sporty Flip-Flops</h3>
+                    <p class="product-desc">Durable EVA sole with ergonomic footbed.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#3a5a40"></span>
+                        <span class="color-dot" style="background:#e74c3c"></span>
+                        <span class="color-dot" style="background:#3498db"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹599</span>
+                        <button class="add-cart" data-name="Sporty Flip-Flops" data-price="599">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loafers -->
+            <div class="product-card" data-category="loafers">
+                <div class="product-badge">Classic</div>
+                <div class="product-emoji">👞</div>
+                <div class="product-info">
+                    <p class="product-cat">Loafers</p>
+                    <h3>Leather Penny Loafer</h3>
+                    <p class="product-desc">Timeless penny loafers crafted from genuine leather.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#6b4226"></span>
+                        <span class="color-dot" style="background:#2d2d2d"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹3,799</span>
+                        <button class="add-cart" data-name="Leather Penny Loafer" data-price="3799">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="loafers">
+                <div class="product-emoji">👞</div>
+                <div class="product-info">
+                    <p class="product-cat">Loafers</p>
+                    <h3>Velvet Tassel Loafer</h3>
+                    <p class="product-desc">Luxurious velvet loafers with gold tassel detail.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#3a5a40"></span>
+                        <span class="color-dot" style="background:#4a0080"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹2,899</span>
+                        <button class="add-cart" data-name="Velvet Tassel Loafer" data-price="2899">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wedges -->
+            <div class="product-card" data-category="wedges">
+                <div class="product-badge">Trending</div>
+                <div class="product-emoji">👡</div>
+                <div class="product-info">
+                    <p class="product-cat">Wedges</p>
+                    <h3>Espadrille Wedge</h3>
+                    <p class="product-desc">Jute-wrapped espadrille wedge for summer vibes.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#c9b99a"></span>
+                        <span class="color-dot" style="background:#fff"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹2,099</span>
+                        <button class="add-cart" data-name="Espadrille Wedge" data-price="2099">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="wedges">
+                <div class="product-emoji">👡</div>
+                <div class="product-info">
+                    <p class="product-cat">Wedges</p>
+                    <h3>Cork Platform Wedge</h3>
+                    <p class="product-desc">Statement cork platform with ankle-strap buckle.</p>
+                    <div class="product-colors">
+                        <span class="color-dot" style="background:#6b4226"></span>
+                        <span class="color-dot" style="background:#2d2d2d"></span>
+                    </div>
+                    <div class="product-footer">
+                        <span class="price">₹2,599</span>
+                        <button class="add-cart" data-name="Cork Platform Wedge" data-price="2599">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- DEALS BANNER -->
+    <section class="deals" id="deals">
+        <div class="deals-content">
+            <p class="section-tag">Limited Time</p>
+            <h2>Exclusive <span class="accent">Deals</span> Just for You</h2>
+            <p>Get up to 40% off on selected styles. Hurry – offers end soon!</p>
+            <div class="deal-cards">
+                <div class="deal-card">
+                    <div class="deal-emoji">👠</div>
+                    <h3>Heels & Wedges</h3>
+                    <p class="deal-off">Up to 30% Off</p>
+                    <a href="#collection" class="btn-deal">Shop Now</a>
+                </div>
+                <div class="deal-card featured-deal">
+                    <div class="deal-badge">HOT DEAL</div>
+                    <div class="deal-emoji">👟</div>
+                    <h3>All Sneakers</h3>
+                    <p class="deal-off">Up to 40% Off</p>
+                    <a href="#collection" class="btn-deal">Shop Now</a>
+                </div>
+                <div class="deal-card">
+                    <div class="deal-emoji">🩴</div>
+                    <h3>Sandals & Flats</h3>
+                    <p class="deal-off">Up to 25% Off</p>
+                    <a href="#collection" class="btn-deal">Shop Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials">
+        <div class="section-header">
+            <p class="section-tag">Customer Love</p>
+            <h2>What Our <span class="accent">Customers</span> Say</h2>
+        </div>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Absolutely love the Ballet Flats! Super comfortable and stylish. Will definitely order again."</p>
+                <div class="reviewer">
+                    <div class="avatar">P</div>
+                    <div><strong>Priya S.</strong><span>Mumbai</span></div>
+                </div>
+            </div>
+            <div class="testimonial-card featured-testimonial">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"The Chelsea Boots are exactly what I was looking for. Premium quality at a great price!"</p>
+                <div class="reviewer">
+                    <div class="avatar">A</div>
+                    <div><strong>Ananya K.</strong><span>Delhi</span></div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p>"Fast delivery and the sneakers fit perfectly. StepGreen is my go-to shoe store now!"</p>
+                <div class="reviewer">
+                    <div class="avatar">R</div>
+                    <div><strong>Riya M.</strong><span>Bangalore</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <p class="section-tag">Get in Touch</p>
+            <h2>Contact <span class="accent">Us</span></h2>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-item">📍 <span>123 Fashion Street, Mumbai, India</span></div>
+                <div class="info-item">📞 <span>+91 98765 43210</span></div>
+                <div class="info-item">✉️ <span>hello@stepgreen.in</span></div>
+                <div class="info-item">⏰ <span>Mon–Sat: 10am – 8pm</span></div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Your Name" required id="formName" />
+                <input type="email" placeholder="Your Email" required id="formEmail" />
+                <textarea placeholder="Your Message" rows="4" required id="formMessage"></textarea>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="logo-icon">👟</span>
+                <span class="logo-text">Step<span class="accent">Green</span></span>
+                <p>Walk every step in style.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#deals">Deals</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Returns Policy</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">📸</a>
+                    <a href="#" class="social-icon">🐦</a>
+                    <a href="#" class="social-icon">📘</a>
+                    <a href="#" class="social-icon">▶️</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 StepGreen. All rights reserved. Made with 💚</p>
+        </div>
+    </footer>
+
+    <!-- CART SIDEBAR -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>🛒 Your Cart</h3>
+            <button id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <p>👟</p>
+                <p>Your cart is empty!</p>
+                <a href="#collection" class="btn-primary" id="startShoppingBtn">Start Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer" id="cartFooter" style="display:none">
+            <div class="cart-total">Total: <span id="cartTotal">₹0</span></div>
+            <button class="btn-primary checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast" id="toast"></div>
+
+    <!-- BACK TO TOP -->
+    <button class="back-to-top" id="backToTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
